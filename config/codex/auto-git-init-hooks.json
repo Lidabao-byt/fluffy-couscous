@@ -1,0 +1,19 @@
+{
+  "description": "Initialize Git for Codex task folders under C:\\Users\\Admin\\Documents\\Codex.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Admin\\.codex\\hooks\\init-git.ps1\"",
+            "commandWindows": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File \"C:\\Users\\Admin\\.codex\\hooks\\init-git.ps1\"",
+            "timeout": 30,
+            "statusMessage": "Checking Git repository"
+          }
+        ]
+      }
+    ]
+  }
+}
